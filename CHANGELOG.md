@@ -36,6 +36,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
+- Bumped the Maven Wrapper distribution from 3.10.0 to 3.10.1 (#90, @diegorojasfaundez139)
 - Bumped logstash-logback-encoder from 8.0 to 8.1 (#92, @diegorojasfaundez139)
 - Bumped GreenMail from 2.1.13 to 2.1.15 (#89, @diegorojasfaundez139)
 - Bumped Testcontainers from 1.21.3 to 1.21.4 (#91, @Jana1805)
